@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>InterviewX – Mock interview</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header>
+<div class="container nav">
+<a class="brand" href="index.html" aria-label="InterviewX home"><img src="assets/logo.png" alt="InterviewX"></a>
+<nav class="nav-links" aria-label="Main">
+<a href="index.html">Home</a>
+<a href="dashboard.html">Dashboard</a>
+<a href="mock.html" aria-current="page">Mock interview</a>
+<a class="btn btn-primary" href="practice.html">Practice</a>
+</nav>
+</div>
+</header>
+
+<main class="container mock-page">
+<section class="card">
+
+<div id="setup">
+<h1 class="q">Mock interview</h1>
+<p class="sub">Pick a role. The interviewer asks 4 questions and may ask a follow-up after each one.</p>
+<label for="role">Role</label>
+<select id="role"></select>
+<div class="btns">
+<button class="btn btn-primary" id="start" type="button">Start interview</button>
+</div>
+</div>
+
+<div id="session" hidden>
+<div class="mhead"><span id="who"></span><span id="prog"></span></div>
+<div class="chatlog" id="log" role="log" aria-live="polite"></div>
+<form class="composer" id="form">
+<label class="sr" for="msg">Your answer</label>
+<textarea id="msg" placeholder="Type your answer. Press Enter to send, Shift + Enter for a new line."></textarea>
+<button class="btn btn-primary" id="send" type="submit">Send</button>
+</form>
+<div class="fb" id="summary" hidden></div>
+</div>
+
+</section>
+</main>
+
+<script src="js/questions.js"></script>
+<script src="js/api.js"></script>
+<script src="js/mock.js"></script>
+</body>
+</html>

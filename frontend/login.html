@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>InterviewX – Log in or sign up</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header>
+<div class="container nav">
+<a class="brand" href="index.html" aria-label="InterviewX home"><img src="assets/logo.png" alt="InterviewX"></a>
+<nav class="nav-links" aria-label="Main">
+<a href="index.html">Home</a>
+<a class="btn btn-primary" href="practice.html">Practice</a>
+</nav>
+</div>
+</header>
+
+<main class="auth">
+<section class="card" aria-labelledby="title">
+<div class="switch" role="group" aria-label="Choose an option">
+<button type="button" id="tabLogin" aria-pressed="true">Log in</button>
+<button type="button" id="tabSignup" aria-pressed="false">Sign up</button>
+</div>
+
+<h1 class="q" id="title">Welcome back</h1>
+<p class="sub" id="lead">Log in to continue your interview practice.</p>
+
+<form id="form" novalidate>
+<div class="field" id="nameField" hidden>
+<label for="name">Full name</label>
+<input id="name" type="text" autocomplete="name" aria-describedby="e-name">
+<span class="err" id="e-name" role="alert"></span>
+</div>
+
+<div class="field">
+<label for="email">Email</label>
+<input id="email" type="email" autocomplete="email" aria-describedby="e-email">
+<span class="err" id="e-email" role="alert"></span>
+</div>
+
+<div class="field">
+<label for="pw">Password</label>
+<div class="pw">
+<input id="pw" type="password" autocomplete="current-password" aria-describedby="hint e-pw">
+<button type="button" id="toggle" aria-label="Show password" aria-pressed="false">Show</button>
+</div>
+<small class="count" id="hint" hidden>At least 8 characters, including a number.</small>
+<span class="err" id="e-pw" role="alert"></span>
+</div>
+
+<button class="btn btn-primary" id="submit" type="submit">Log in</button>
+</form>
+
+<div class="fb" id="done" hidden></div>
+<p class="alt" id="alt"></p>
+<p class="demo">Demo only: accounts are not saved yet. Real sign-up and login arrive with the backend.</p>
+</section>
+</main>
+
+<script src="js/auth.js"></script>
+</body>
+</html>

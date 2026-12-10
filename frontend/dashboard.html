@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>InterviewX – Dashboard</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header>
+<div class="container nav">
+<a class="brand" href="index.html" aria-label="InterviewX home"><img src="assets/logo.png" alt="InterviewX"></a>
+<nav class="nav-links" aria-label="Main">
+<a href="index.html">Home</a>
+<a href="mock.html">Mock interview</a>
+<a href="dashboard.html" aria-current="page">Dashboard</a>
+<a class="btn btn-primary" href="practice.html">Practice</a>
+</nav>
+</div>
+</header>
+
+<main class="container dash">
+<h1 class="q">Your progress</h1>
+<p class="sub" id="lead">Loading your progress…</p>
+
+<div class="stats-grid" id="stats"></div>
+
+<section class="card">
+<h2>Progress by role</h2>
+<div id="roles"></div>
+</section>
+
+<section class="card">
+<h2>STAR strengths</h2>
+<p class="sub">Share of your answers where each section has enough detail.</p>
+<div id="star"></div>
+<p class="sub" id="tip"></p>
+</section>
+
+<div class="btns">
+<button class="btn" id="clear" type="button">Clear all saved answers</button>
+</div>
+</main>
+
+<script src="js/questions.js"></script>
+<script src="js/dashboard.js"></script>
+</body>
+</html>

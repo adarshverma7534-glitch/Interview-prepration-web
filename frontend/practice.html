@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>InterviewX – Practice</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header>
+<div class="container nav">
+<a class="brand" href="index.html" aria-label="InterviewX home"><img src="assets/logo.png" alt="InterviewX"></a>
+<div class="meta"><span id="cnt"></span><div class="track" id="pb" role="progressbar" aria-label="Round progress" aria-valuemin="1" aria-valuenow="1"><i id="bar"></i></div></div>
+</div>
+</header>
+
+<main class="container practice">
+<section class="card" aria-labelledby="q">
+<label for="role" style="margin-top:0">Role</label>
+<select id="role"></select>
+
+<h1 class="q" id="q"></h1>
+<p class="sub">Answer in the STAR format. Write it the way you would say it in the interview.</p>
+
+<label for="s">Situation <span>Where and when did this happen?</span></label>
+<textarea id="s"></textarea>
+<small class="count" id="cs"></small>
+<label for="t">Task <span>What was your responsibility?</span></label>
+<textarea id="t"></textarea>
+<small class="count" id="ct"></small>
+<label for="a">Action <span>What did you do, step by step?</span></label>
+<textarea id="a"></textarea>
+<small class="count" id="ca"></small>
+<label for="r">Result <span>What changed because of your actions?</span></label>
+<textarea id="r"></textarea>
+<small class="count" id="cr"></small>
+
+<div class="btns">
+<button class="btn btn-primary" id="get" type="button">Get feedback</button>
+<button class="btn" id="prev" type="button">Previous</button>
+<button class="btn" id="next" type="button">Next question</button>
+</div>
+<div class="fb" id="fb" role="status" hidden></div>
+</section>
+
+<aside class="tips">
+<h2>How to answer</h2>
+<ol>
+<li><b>S</b><div><strong>Situation</strong><span>Set the scene in one or two sentences.</span></div></li>
+<li><b>T</b><div><strong>Task</strong><span>Say what you were responsible for.</span></div></li>
+<li><b>A</b><div><strong>Action</strong><span>Spend most of your time here. Use “I”, not “we”.</span></div></li>
+<li><b>R</b><div><strong>Result</strong><span>End with an outcome, ideally with a number.</span></div></li>
+</ol>
+</aside>
+</main>
+
+<script src="js/questions.js"></script>
+<script src="js/api.js"></script>
+<script src="js/practice.js"></script>
+</body>
+</html>
